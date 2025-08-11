@@ -1,0 +1,16 @@
+{"level":"info","message":"Payment received","service":"paymentService"}
+{
+  message: 'Payment received',
+  level: 'info',
+  service: 'paymentService'
+}
+{
+  message: 'Payment received',
+  level: 'info',
+  service: 'paymentService'
+}
+{
+  message: 'Request processed for /payment',
+  level: 'info',
+  durationMs: 1029
+}

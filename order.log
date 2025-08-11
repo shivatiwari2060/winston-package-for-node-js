@@ -1,0 +1,18 @@
+{
+  message: 'order failed',
+  level: 'error',
+  service: 'orderService',
+  timestamp: '2025-08-11T04:17:34.053Z'
+}
+{
+  message: 'order failed',
+  level: 'error',
+  service: 'orderService',
+  timestamp: '2025-08-11T04:20:40.554Z'
+}
+{
+  message: 'order failed',
+  level: 'error',
+  service: 'orderService',
+  timestamp: '2025-08-11T04:26:50.724Z'
+}

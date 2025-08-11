@@ -1,0 +1,4 @@
+{"level":"info","message":"An info log"}
+{"level":"error","message":"An error log"}
+
+{"isAuthenticated":false,"level":"error","message":"An error log","method":"GET","timestamp":"2025-08-11T03:33:01.277Z"}
